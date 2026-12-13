@@ -1,0 +1,6 @@
+Mechanism,Resale price ($),Max gross speculative markup ($),Markup (% of original price),Expected net speculative return ($),Seller net gain on resale ($),Willing buyers at price,Expected recipient valuation ($),Allocation efficiency (% of E[max v]),Secondary buyer consumer surplus ($),Organizer additional revenue ($),Primary buyer surplus change ($),Expected targeted side payment ($),Escrow cost per entrant ($)
+1. Unrestricted resale,400.0,300.0,300.0,265.0,295.0,5.0,425.0,96.53739612188366,25.0,0.0,0.0,,0.0
+"2. FCFS resale, 20% cap (original TicketChain)",120.0,20.0,20.0,13.0,15.0,33.0,285.0,64.73684210526315,165.0,0.0,0.0,144.109756097561,0.0
+"3. Randomized resale, 20% cap",120.0,20.0,20.0,13.0,15.0,33.0,285.0,64.73684210526315,165.0,0.0,0.0,4.852180339985218,0.01643835616438356
+4. Randomized face-value resale (0% cap),100.0,0.0,0.0,-5.0,-5.0,35.0,275.0,62.46537396121884,175.0,0.0,0.0,4.860627177700349,0.0136986301369863
+5. Market-clearing primary pricing (benchmark),400.0,0.0,0.0,-5.0,-5.0,5.0,425.0,96.53739612188366,25.0,300.0,-300.0,,0.0

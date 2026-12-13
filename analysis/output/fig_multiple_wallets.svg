@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" font-family="Arial, sans-serif" font-size="12">
+<rect width="640" height="400" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Win probability with multiple wallets</text>
+<line x1="70" x2="470" y1="340.0" y2="340.0" stroke="#e5e5e5"/>
+<text x="62" y="344.0" text-anchor="end" fill="#444">0.00</text>
+<line x1="70" x2="470" y1="282.0" y2="282.0" stroke="#e5e5e5"/>
+<text x="62" y="286.0" text-anchor="end" fill="#444">0.08</text>
+<line x1="70" x2="470" y1="224.0" y2="224.0" stroke="#e5e5e5"/>
+<text x="62" y="228.0" text-anchor="end" fill="#444">0.16</text>
+<line x1="70" x2="470" y1="166.0" y2="166.0" stroke="#e5e5e5"/>
+<text x="62" y="170.0" text-anchor="end" fill="#444">0.24</text>
+<line x1="70" x2="470" y1="108.0" y2="108.0" stroke="#e5e5e5"/>
+<text x="62" y="112.0" text-anchor="end" fill="#444">0.32</text>
+<line x1="70" x2="470" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end" fill="#444">0.40</text>
+<text x="70.0" y="358" text-anchor="middle" fill="#444">1</text>
+<text x="91.1" y="358" text-anchor="middle" fill="#444">2</text>
+<text x="154.2" y="358" text-anchor="middle" fill="#444">5</text>
+<text x="259.5" y="358" text-anchor="middle" fill="#444">10</text>
+<text x="470.0" y="358" text-anchor="middle" fill="#444">20</text>
+<line x1="70" x2="470" y1="340" y2="340" stroke="#333"/>
+<line x1="70" x2="70" y1="50" y2="340" stroke="#333"/>
+<text x="270.0" y="386" text-anchor="middle">Wallets controlled by one speculator</text>
+<text transform="translate(18,195.0) rotate(-90)" text-anchor="middle">Win probability</text>
+<polyline points="70.0,319.9 91.1,300.8 154.2,249.4 259.5,178.9 470.0,76.4" fill="none" stroke="#C4513A" stroke-width="2.5"/>
+<circle cx="70.0" cy="319.9" r="3.5" fill="#C4513A"/>
+<circle cx="91.1" cy="300.8" r="3.5" fill="#C4513A"/>
+<circle cx="154.2" cy="249.4" r="3.5" fill="#C4513A"/>
+<circle cx="259.5" cy="178.9" r="3.5" fill="#C4513A"/>
+<circle cx="470.0" cy="76.4" r="3.5" fill="#C4513A"/>
+<line x1="484" x2="504" y1="60" y2="60" stroke="#C4513A" stroke-width="2.5"/>
+<text x="510" y="64">No registry</text>
+<polyline points="70.0,319.9 91.1,319.9 154.2,319.9 259.5,319.9 470.0,319.9" fill="none" stroke="#2E7D4F" stroke-width="2.5"/>
+<circle cx="70.0" cy="319.9" r="3.5" fill="#2E7D4F"/>
+<circle cx="91.1" cy="319.9" r="3.5" fill="#2E7D4F"/>
+<circle cx="154.2" cy="319.9" r="3.5" fill="#2E7D4F"/>
+<circle cx="259.5" cy="319.9" r="3.5" fill="#2E7D4F"/>
+<circle cx="470.0" cy="319.9" r="3.5" fill="#2E7D4F"/>
+<line x1="484" x2="504" y1="82" y2="82" stroke="#2E7D4F" stroke-width="2.5"/>
+<text x="510" y="86">Participant registry</text>
+<text x="70" y="398" font-size="10" fill="#777">Illustrative assumptions; not estimated from data.</text>
+</svg>

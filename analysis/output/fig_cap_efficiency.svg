@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" font-family="Arial, sans-serif" font-size="12">
+<rect width="640" height="400" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Allocation efficiency and buyer surplus vs. resale cap</text>
+<line x1="70" x2="470" y1="340.0" y2="340.0" stroke="#e5e5e5"/>
+<text x="62" y="344.0" text-anchor="end" fill="#444">0</text>
+<line x1="70" x2="470" y1="282.0" y2="282.0" stroke="#e5e5e5"/>
+<text x="62" y="286.0" text-anchor="end" fill="#444">39</text>
+<line x1="70" x2="470" y1="224.0" y2="224.0" stroke="#e5e5e5"/>
+<text x="62" y="228.0" text-anchor="end" fill="#444">77</text>
+<line x1="70" x2="470" y1="166.0" y2="166.0" stroke="#e5e5e5"/>
+<text x="62" y="170.0" text-anchor="end" fill="#444">116</text>
+<line x1="70" x2="470" y1="108.0" y2="108.0" stroke="#e5e5e5"/>
+<text x="62" y="112.0" text-anchor="end" fill="#444">154</text>
+<line x1="70" x2="470" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end" fill="#444">193</text>
+<text x="70.0" y="358" text-anchor="middle" fill="#444">0</text>
+<text x="110.0" y="358" text-anchor="middle" fill="#444">5</text>
+<text x="150.0" y="358" text-anchor="middle" fill="#444">10</text>
+<text x="230.0" y="358" text-anchor="middle" fill="#444">20</text>
+<text x="470.0" y="358" text-anchor="middle" fill="#444">50</text>
+<line x1="70" x2="470" y1="340" y2="340" stroke="#333"/>
+<line x1="70" x2="70" y1="50" y2="340" stroke="#333"/>
+<text x="270.0" y="386" text-anchor="middle">Resale cap (% over original price)</text>
+<text transform="translate(18,195.0) rotate(-90)" text-anchor="middle">Percent / $</text>
+<polyline points="70.0,245.9 110.0,245.0 150.0,244.2 230.0,242.5 470.0,237.3" fill="none" stroke="#1F4E79" stroke-width="2.5"/>
+<circle cx="70.0" cy="245.9" r="3.5" fill="#1F4E79"/>
+<circle cx="110.0" cy="245.0" r="3.5" fill="#1F4E79"/>
+<circle cx="150.0" cy="244.2" r="3.5" fill="#1F4E79"/>
+<circle cx="230.0" cy="242.5" r="3.5" fill="#1F4E79"/>
+<circle cx="470.0" cy="237.3" r="3.5" fill="#1F4E79"/>
+<line x1="484" x2="504" y1="60" y2="60" stroke="#1F4E79" stroke-width="2.5"/>
+<text x="510" y="64">Efficiency (% of E[max v])</text>
+<polyline points="70.0,76.4 110.0,80.1 150.0,83.9 230.0,91.4 470.0,114.0" fill="none" stroke="#C4513A" stroke-width="2.5"/>
+<circle cx="70.0" cy="76.4" r="3.5" fill="#C4513A"/>
+<circle cx="110.0" cy="80.1" r="3.5" fill="#C4513A"/>
+<circle cx="150.0" cy="83.9" r="3.5" fill="#C4513A"/>
+<circle cx="230.0" cy="91.4" r="3.5" fill="#C4513A"/>
+<circle cx="470.0" cy="114.0" r="3.5" fill="#C4513A"/>
+<line x1="484" x2="504" y1="82" y2="82" stroke="#C4513A" stroke-width="2.5"/>
+<text x="510" y="86">Buyer surplus ($)</text>
+<text x="70" y="398" font-size="10" fill="#777">Illustrative assumptions; not estimated from data.</text>
+</svg>

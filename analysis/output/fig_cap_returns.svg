@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" font-family="Arial, sans-serif" font-size="12">
+<rect width="640" height="400" fill="white"/>
+<text x="320.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Speculative return and side payments vs. resale cap</text>
+<line x1="70" x2="470" y1="340.0" y2="340.0" stroke="#e5e5e5"/>
+<text x="62" y="344.0" text-anchor="end" fill="#444">-5</text>
+<line x1="70" x2="470" y1="282.0" y2="282.0" stroke="#e5e5e5"/>
+<text x="62" y="286.0" text-anchor="end" fill="#444">30</text>
+<line x1="70" x2="470" y1="224.0" y2="224.0" stroke="#e5e5e5"/>
+<text x="62" y="228.0" text-anchor="end" fill="#444">64</text>
+<line x1="70" x2="470" y1="166.0" y2="166.0" stroke="#e5e5e5"/>
+<text x="62" y="170.0" text-anchor="end" fill="#444">99</text>
+<line x1="70" x2="470" y1="108.0" y2="108.0" stroke="#e5e5e5"/>
+<text x="62" y="112.0" text-anchor="end" fill="#444">134</text>
+<line x1="70" x2="470" y1="50.0" y2="50.0" stroke="#e5e5e5"/>
+<text x="62" y="54.0" text-anchor="end" fill="#444">168</text>
+<line x1="70" x2="470" y1="331.6" y2="331.6" stroke="#888"/>
+<text x="70.0" y="358" text-anchor="middle" fill="#444">0</text>
+<text x="110.0" y="358" text-anchor="middle" fill="#444">5</text>
+<text x="150.0" y="358" text-anchor="middle" fill="#444">10</text>
+<text x="230.0" y="358" text-anchor="middle" fill="#444">20</text>
+<text x="470.0" y="358" text-anchor="middle" fill="#444">50</text>
+<line x1="70" x2="470" y1="340" y2="340" stroke="#333"/>
+<line x1="70" x2="70" y1="50" y2="340" stroke="#333"/>
+<text x="270.0" y="386" text-anchor="middle">Resale cap (% over original price)</text>
+<text transform="translate(18,195.0) rotate(-90)" text-anchor="middle">$ per ticket</text>
+<polyline points="70.0,340.0 110.0,332.5 150.0,324.9 230.0,309.9 470.0,264.7" fill="none" stroke="#C4513A" stroke-width="2.5"/>
+<circle cx="70.0" cy="340.0" r="3.5" fill="#C4513A"/>
+<circle cx="110.0" cy="332.5" r="3.5" fill="#C4513A"/>
+<circle cx="150.0" cy="324.9" r="3.5" fill="#C4513A"/>
+<circle cx="230.0" cy="309.9" r="3.5" fill="#C4513A"/>
+<circle cx="470.0" cy="264.7" r="3.5" fill="#C4513A"/>
+<line x1="484" x2="504" y1="60" y2="60" stroke="#C4513A" stroke-width="2.5"/>
+<text x="510" y="64">Net speculative return</text>
+<polyline points="70.0,75.6 110.0,79.4 150.0,83.1 230.0,90.7 470.0,113.2" fill="none" stroke="#434343" stroke-width="2.5"/>
+<circle cx="70.0" cy="75.6" r="3.5" fill="#434343"/>
+<circle cx="110.0" cy="79.4" r="3.5" fill="#434343"/>
+<circle cx="150.0" cy="83.1" r="3.5" fill="#434343"/>
+<circle cx="230.0" cy="90.7" r="3.5" fill="#434343"/>
+<circle cx="470.0" cy="113.2" r="3.5" fill="#434343"/>
+<line x1="484" x2="504" y1="82" y2="82" stroke="#434343" stroke-width="2.5"/>
+<text x="510" y="86">Side payment, FCFS</text>
+<polyline points="70.0,323.5 110.0,323.5 150.0,323.5 230.0,323.5 470.0,323.5" fill="none" stroke="#2E7D4F" stroke-width="2.5"/>
+<circle cx="70.0" cy="323.5" r="3.5" fill="#2E7D4F"/>
+<circle cx="110.0" cy="323.5" r="3.5" fill="#2E7D4F"/>
+<circle cx="150.0" cy="323.5" r="3.5" fill="#2E7D4F"/>
+<circle cx="230.0" cy="323.5" r="3.5" fill="#2E7D4F"/>
+<circle cx="470.0" cy="323.5" r="3.5" fill="#2E7D4F"/>
+<line x1="484" x2="504" y1="104" y2="104" stroke="#2E7D4F" stroke-width="2.5"/>
+<text x="510" y="108">Side payment, random</text>
+<text x="70" y="398" font-size="10" fill="#777">Illustrative assumptions; not estimated from data.</text>
+</svg>
